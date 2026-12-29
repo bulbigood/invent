@@ -16,7 +16,7 @@ The installable directory contains only [SKILL.md](skills/invent/SKILL.md). The 
 
 ## Evidence and development
 
-[INV-24: practical invention in English](evals/INV-24/protocol.md) is a study design, not a result. It covers 120 new everyday, technical and creative requests. The [cases](evals/INV-24/cases.jsonl) are separate from the [assessment guide](evals/INV-24/assessment.md).
+[INV-24 results and research directions](evals/INV-24/results.md) compare the same 120 English requests in opposite display orders. Invent led 49 to 20 (51 Mixed) and 47 to 23 (50 Mixed). These are paired judgments, not independent samples. See the [source protocol](evals/INV-24/protocol.md), [cases](evals/INV-24/cases.jsonl) and [assessment guide](evals/INV-24/assessment.md).
 
 [INV-23](evals/INV-23/results.md) compared direct skill delivery with no skill on 36 Russian tasks at medium reasoning. The judge preferred invent 19 times, absence 7 times, with 10 Mixed. Preferences varied with display order and generation used 2.34× as many tokens. This does not measure automatic skill selection.
 
