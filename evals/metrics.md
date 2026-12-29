@@ -1,0 +1,11 @@
+# Measurement contract
+
+The unit is a matched goal, not a reason bullet. Decode C = current, A = absent, M = Mixed; these are **not** the blind display letters. Count every valid preference even if the preferred answer fails requirements. Mixed is no compelling preference, not evidence of equivalence. Report M/N over all valid pairs, distinct goals, and each planned slice even with zero Mixed. If N is zero report no rate. List missing, incomplete, duplicate, ambiguous and other exclusions separately.
+
+Before judging, a blind assessor records two letters per answer, each Y (yes), N (definite failure), U (uncertain). R: solves the actual request and satisfies each explicit constraint, including counts and forbidden substitutes. J: proposals, examples and optional extras work jointly under the stated assumptions; replay the critical action and check handoffs, consequences and bypasses. Cite evidence privately. Do not silently add quality requirements. YY is a strict pass, any N a definite miss. Relaxed sensitivity allows U without N. In g03, showing only one label at a time did not establish that the visitor could not reveal both in sequence: YU for both, despite a preference.
+
+[The protocol](INV-23/protocol.md) specifies blocks, nine domains, decision thresholds and the one primary sign test. In the score output counts are C/A/M, strict and misses are C/A, `decision` is the practical choice or null, `relaxed` allows uncertainty, `changed_without` lists deletions that alter the decision. `p` is null without decisive signs. No subgroup inference. Report display-order limitations separately; reversing order requires separate approval.
+
+`tokens` holds [input, output] for current, absent and judge in order. Compare total matched generation tokens as C/A, separate from judge usage. Add discarded attempts separately, report unknown charges and deviation from estimate. Count admissions and receipts. Separate monotonic queue wait from worker duration; summed concurrent durations are not elapsed time. `reasons` counts feedback items, not independent samples.
+
+Delivery is not discovery. For a separate access experiment, record successful reads, requested files, errors and call order. After freezing scores, distinguish observable application, not evidenced and uncertain. Never infer hidden reasoning or causal effects from self-selected reads.
