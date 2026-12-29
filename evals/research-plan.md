@@ -1,5 +1,7 @@
 # Research plan: when should invent run, and what should it change?
 
+See [next research priorities](next-research.md) for the proposed follow-up. This page records the first program.
+
 **Quality → Generalization → Optimization → Activation → Final confirmation.** Improve what the skill does before deciding when to load it. Otherwise a broader body can make an early routing decision obsolete. The sections below the outcome preserve the original decision rules.
 
 ## Program outcome: retain the current skill
