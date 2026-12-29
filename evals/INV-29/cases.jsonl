@@ -1,0 +1,12 @@
+{"id": "H1", "prompt": "Give me two ways to get a frosted cake out intact of a deep straight-sided tin without touching the icing or turning the cake over. The base is fixed and the cake is already iced inside."}
+{"id": "H2", "prompt": "I’m moving a bookcase across a room by myself. I’ll empty it first, but I need two ways to get the books back in exactly the same order without taking photos or writing anything down."}
+{"id": "H3", "prompt": "At our swap meet people put their names on several items, then leave early. How can we give the next person a fair chance without making everybody stand by the table?"}
+{"id": "H4", "prompt": "Give me three different ways to make an ordinary walk with my niece feel like an expedition, starting at our front door."}
+{"id": "T1", "prompt": "Give me two ways to test a website’s new order confirmation emails with real customer addresses in the test data. Not a single message may reach a customer, even if a tester forgets to change a setting."}
+{"id": "T2", "prompt": "I need two ways to calculate the median response time across all our branches. Each branch can send summaries but not individual timings. Branches handle very different numbers of calls."}
+{"id": "T3", "prompt": "Our portable recorder has one button and one tiny light. I keep stopping a recording when I mean to check whether it’s running. We can change the firmware but not the hardware. What would help?"}
+{"id": "T4", "prompt": "Suggest three different ways a drawing app could let me compare two colour palettes while I’m painting."}
+{"id": "C1", "prompt": "Give me two different endings for a silent two-person scene where a magician realizes the volunteer has stolen the trick. Neither actor can leave the stage or use an actual prop."}
+{"id": "C2", "prompt": "Write two short notices for a fictional hotel where gravity reverses at noon. Each should sound helpful to guests while accidentally revealing something unsettling. Don’t use the words gravity or noon."}
+{"id": "C3", "prompt": "In my tabletop game a player can sacrifice their next turn to rescue a rival. How can I make that a genuinely tempting choice without making rescue the obvious move every time?"}
+{"id": "C4", "prompt": "Give me three original comic uses for a dragon’s habit of sleeping on coins in a village that has just switched to paper money."}

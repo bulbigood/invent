@@ -1,6 +1,6 @@
 # INV-25 · Which small checks improve an answer?
 
-**Proposed quality screen, not a launch plan or a result.** The decision is which individual edits deserve further work. Do not change the live skill, test automatic selection, run combined variants or start later [roadmap](../research-plan.md) stages here.
+**Original design.** See the [results](results.md) for the completed comparisons and the interrupted simplicity screen. The decision is which individual edits deserve further work. Do not change the live skill, test automatic selection, run combined variants or start later [roadmap](../research-plan.md) stages here.
 
 ## Why this test
 
