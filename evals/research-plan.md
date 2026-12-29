@@ -1,6 +1,6 @@
 # Research plan: when should invent run, and what should it change?
 
-**Quality → Generalization → Optimization → Activation → Final confirmation.** Improve what the skill does before deciding when to load it. Otherwise a broader body can make an early routing decision obsolete. Only [INV-25: answer quality](INV-25/design.md) is proposed for detailed design now.
+**Quality → Generalization → Optimization → Activation → Final confirmation.** Improve what the skill does before deciding when to load it. Otherwise a broader body can make an early routing decision obsolete. The [INV-25–29 screens](screening-results.md) retained the current body. Keep it fixed for activation testing. The sections below preserve the original decision rules; untested hypotheses remain open only on the evidence specified below.
 
 This is a roadmap, not a launch protocol or approval to run. The comparator is the [current skill at the planning baseline](https://github.com/bulbigood/invent/blob/346d88008f6197db9cf8946a047de94c6596aceb/skills/invent/SKILL.md), not an assistant without the skill. Reassess if that baseline changes.
 
@@ -12,7 +12,7 @@ Use the [case ledger and examples](INV-24/results.md) for design and regression 
 
 ## Before tuning
 
-Reserve separate activation and final-confirmation sets before optimizing the skill. Freeze their membership and digests, keep them out of development and separate entire source families, including translations and close rewrites. Do not select activation examples from improvements observed during tuning. Neither set is created or opened by this proposal. Record token use from the first stage, but defer compression until the content stabilizes.
+Reserve separate activation and final-confirmation sets before optimizing the skill. Freeze their membership and digests, keep them out of development and separate entire source families, including translations and close rewrites. Do not select activation examples from improvements observed during tuning. Both sets were reserved before INV-25 and are excluded from the published development materials. Record token use from the first stage, but defer compression until the content stabilizes.
 
 ## 1. Quality — first experiment
 
