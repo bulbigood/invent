@@ -16,6 +16,8 @@ The installable directory contains only [SKILL.md](skills/invent/SKILL.md). The 
 
 ## Evidence and development
 
+[Next research priorities](evals/next-research.md) start with [INV-31](evals/INV-31/design.md): when a user asks for two ways out, do both work, and do they work differently? This is a proposed study, not a result.
+
 [INV-30](evals/INV-30/results.md) found that the model loaded `invent` on all 12 direct or implicit opportunities and none of six routine tasks in a 16-skill catalog. The [seven earlier edits](evals/screening-results.md) did not advance. The [program outcome](evals/research-plan.md) explains why both the skill and its description remain unchanged and why no final comparison was needed.
 
 [INV-24 results and research directions](evals/INV-24/results.md) compare the same 120 English requests in opposite display orders. Invent led 49 to 20 (51 Mixed) and 47 to 23 (50 Mixed). These are paired judgments, not independent samples. See the [source protocol](evals/INV-24/protocol.md), [cases](evals/INV-24/cases.jsonl) and [assessment guide](evals/INV-24/assessment.md).
