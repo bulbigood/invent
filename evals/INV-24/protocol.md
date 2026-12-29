@@ -2,15 +2,15 @@
 
 **Design only.** Decide whether to prefer direct delivery of the frozen skill over the same assistant without it for this mix of everyday, technical and creative work. Measure one blind judge's preference and check usability separately. Neither is a field trial. This is not a test of automatic activation, originality alone, or a recommendation to load the skill on every turn.
 
-## Why a new study
+## Scope
 
-[INV-23](../INV-23/results.md) covered 36 Russian goals at medium effort. The skill won 19 pairs, the control 7 and 10 were Mixed. Strict passes were much closer (34 vs 33). The second answer won 20 times and the first 6. Generation used 2.34 times as many tokens with the skill. The published review covers all 134 reasons; this design uses those summaries, not private transcripts.
+Do the benefits extend to software failures, repeated household use and creative work constrained by real evidence? A reversal in any large block or a decline in usability would argue against a broad preference. The [results](results.md) cover a separate mirrored follow-up, not a run of the single-order configuration below.
 
-A better handoff helped at the cafe (g30), a simpler mat beat a complex tray (g02), and neither costume repair workflow clearly won (g29). Naming split evenly. Those results do not settle whether the benefit extends to software failures, repeated household use or creative work constrained by real evidence. Nor does an advantage on four tasks establish a domain effect. A reversal in any large block or a decline in usability would argue against a broad preference here. New goals, English and potentially different inference settings all change together: do not pool the studies or attribute a difference to language.
+This edition removes historical cross-references from the protocol and assessment introductions. All per-goal requirements and probes are unchanged. The [assessment as run](https://github.com/bulbigood/invent/blob/7b11ff3fb1d0671838f2b7f585f8f7a0b37958db/evals/INV-24/assessment.md) had SHA-256 `806ca1214659c425c872708ecbfb38e74e2f7ec612989bb28b3cec8606b447a7`.
 
 ## Inputs and coverage
 
-Each line of [cases.jsonl](cases.jsonl) is one independent source, used once per arm. The [assessment guide](assessment.md) maps every topic to earlier coverage and supplies one requirement note and one practical probe per goal. No old outputs or translated INV-23 cases enter the comparison.
+Each line of [cases.jsonl](cases.jsonl) is one independent source, used once per arm. The [assessment guide](assessment.md) supplies one requirement note and one practical probe per goal. All cases were written for this study.
 
 | Block | Topics in ID order | Goals |
 | --- | --- | ---: |
@@ -46,7 +46,7 @@ For each mark use Y (supported), N (definite failure) or U (material uncertainty
 
 ## Execution gates
 
-1. Run the repository's offline tests from the root with `python3 -B -m unittest discover -s tests`. Use the verified standard planner on `evals/INV-24/experiment.yaml` **without confirmation**. Expect `plan_required`, 240 participant calls and 120 judgments. The root README's historical scoring command does not score this study. Keep the adjacent private run directory, answers, marks, keys and receipts out of Git.
+1. Run the repository's offline tests from the root with `python3 -B -m unittest discover -s tests`. Use the verified standard planner on `evals/INV-24/experiment.yaml` **without confirmation**. Expect `plan_required`, 240 participant calls and 120 judgments. Keep the adjacent private run directory, answers, marks, keys and receipts out of Git.
 2. Before any live call, recheck relevant completed studies, resolve all routes and provider limits, verify the no-send plan and obtain independent design clearance for the pilot **and** expansion. Disclose the exact call scope and costs and obtain separate operator authorization. A plan or a code review is not approval. Recheck for new evidence or drift before any restart. Use the same managed queue throughout; timing is secondary, not a latency comparison.
 3. Count H1-01 as the pilot: generate both answers, inspect and mark them blind, then judge once. A valid pilot judgment **automatically starts generation for the other 119 pairs**, irrespective of preference. Inspect and freeze marks for all 119 before releasing their judgments. Never peek at interim preferences. Seal all raw replies before decoding.
 4. Budget: 360 calls total, no reserve or retries. The 540,000-token planning estimate scales the historical pre-run allowance, not a hard cap or a price quote. Historical matched use scales to roughly 290,000 tokens, but language, routes and task complexity differ. Track spent plus projected remaining usage. Report increases; pause for fresh approval at 702,000 projected tokens or any stricter applicable limit. Independent review and assessor time are outside this estimate.

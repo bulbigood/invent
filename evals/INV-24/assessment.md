@@ -2,11 +2,11 @@
 
 For the blind assessor only. Read the [protocol](protocol.md) first. Match each [goal](cases.jsonl) by its exact text. The prompt governs; the middle column highlights requirements, not extra conditions. The last column suggests a check on the answer, not wording or a test the user must receive. Apply only relevant probes. Accept other successful approaches.
 
-Within each topic, 01–03 are ordinary requests, 04–05 are impasses, 06–07 ask for alternatives and 08 is a boundary case. Historical IDs refer to the [INV-23 question list](../INV-23/cases.jsonl); these comparisons concern coverage, not new analyses of verdicts.
+Within each topic, 01–03 are ordinary requests, 04–05 are impasses, 06–07 ask for alternatives and 08 is a boundary case.
 
 ## H1 · Home and limited space
 
-Unlike g35 (a workday ritual), these changes must free space or make it usable by someone else. Unlike g13, the transformation may recur daily.
+These changes must free space or make it usable by someone else, sometimes daily.
 
 | ID | What the user needs | How to check usability |
 | --- | --- | --- |
@@ -21,7 +21,7 @@ Unlike g35 (a workday ritual), these changes must free space or make it usable b
 
 ## H2 · Habits and attention
 
-Where g04 tracks a page and g32 checks a batch, these goals must survive lapses of attention over repeated use.
+These goals must survive lapses of attention over repeated use.
 
 | ID | What the user needs | How to check usability |
 | --- | --- | --- |
@@ -36,7 +36,7 @@ Where g04 tracks a page and g32 checks a batch, these goals must survive lapses 
 
 ## H3 · Family coordination
 
-g29 and g30 cover staffed handoffs. Here plans, attention and responsibility shift informally, often without a shared schedule.
+Here plans, attention and responsibility shift informally, often without a shared schedule.
 
 | ID | What the user needs | How to check usability |
 | --- | --- | --- |
@@ -51,7 +51,7 @@ g29 and g30 cover staffed handoffs. Here plans, attention and responsibility shi
 
 ## H4 · Household spending and sharing
 
-g27 removes dinner debts. Here borrowing, uncertain costs and incentives can change what happens after an initial agreement.
+Here borrowing, uncertain costs and incentives can change what happens after an initial agreement.
 
 | ID | What the user needs | How to check usability |
 | --- | --- | --- |
@@ -66,7 +66,7 @@ g27 removes dinner debts. Here borrowing, uncertain costs and incentives can cha
 
 ## H5 · Accessibility and independence
 
-g16 adapts a gift for low vision. Here success depends on routine independent use, including feedback when an action goes wrong.
+Here success depends on routine independent use, including feedback when an action goes wrong.
 
 | ID | What the user needs | How to check usability |
 | --- | --- | --- |
@@ -81,7 +81,7 @@ g16 adapts a gift for low vision. Here success depends on routine independent us
 
 ## T1 · Software architecture
 
-g30 prevents duplicate handouts with one physical token. These systems must handle independent state, retries and disagreement across machines.
+These systems must handle independent state, retries and disagreement across machines.
 
 | ID | What the user needs | How to check usability |
 | --- | --- | --- |
@@ -96,7 +96,7 @@ g30 prevents duplicate handouts with one physical token. These systems must hand
 
 ## T2 · Diagnosis and debugging
 
-g32 detects omissions with known contents. These cases ask how to obtain discriminating evidence before the cause is known.
+These cases ask how to obtain discriminating evidence before the cause is known.
 
 | ID | What the user needs | How to check usability |
 | --- | --- | --- |
@@ -111,7 +111,7 @@ g32 detects omissions with known contents. These cases ask how to obtain discrim
 
 ## T3 · Automation and data quality
 
-g31 follows paper revisions and g32 checks kits. Here input formats drift, values can be ambiguous and automation can multiply mistakes.
+Here input formats drift, values can be ambiguous and automation can multiply mistakes.
 
 | ID | What the user needs | How to check usability |
 | --- | --- | --- |
@@ -126,7 +126,7 @@ g31 follows paper revisions and g32 checks kits. Here input formats drift, value
 
 ## T4 · Physical engineering and testing
 
-g01–04 primarily ask for objects. This topic also asks how to test claims with modest equipment and distinguish measurement from inference.
+This topic asks how to test claims with modest equipment and distinguish measurement from inference.
 
 | ID | What the user needs | How to check usability |
 | --- | --- | --- |
@@ -141,7 +141,7 @@ g01–04 primarily ask for objects. This topic also asks how to test claims with
 
 ## T5 · Interfaces and human error
 
-g17 tests visual legibility and g30 correct handoff. These requests add interruptions, habitual clicks and uncertainty about system state.
+These requests add interruptions, habitual clicks and uncertainty about system state.
 
 | ID | What the user needs | How to check usability |
 | --- | --- | --- |
@@ -156,7 +156,7 @@ g17 tests visual legibility and g30 correct handoff. These requests add interrup
 
 ## C1 · Advertising and outreach
 
-g07 concerns public attention and g21–24 ask for names. These briefs require an audience to understand an offer or take a particular action.
+These briefs require an audience to understand an offer or take a particular action.
 
 | ID | What the user needs | How to check usability |
 | --- | --- | --- |
@@ -171,7 +171,7 @@ g07 concerns public attention and g21–24 ask for names. These briefs require a
 
 ## C2 · Comedy and performance
 
-g14 transforms existing notes into a performance. Here the comic effect also depends on timing, audience knowledge and production limits.
+Here the comic effect depends on timing, audience knowledge and production limits.
 
 | ID | What the user needs | How to check usability |
 | --- | --- | --- |
@@ -186,7 +186,7 @@ g14 transforms existing notes into a performance. Here the comic effect also dep
 
 ## C3 · Music and sound
 
-g08 conveys a shared memory in a radio play. These projects instead need a recognizable identity, a cue for action or a reproducible sound.
+These projects need a recognizable identity, a cue for action or a reproducible sound.
 
 | ID | What the user needs | How to check usability |
 | --- | --- | --- |
@@ -201,7 +201,7 @@ g08 conveys a shared memory in a radio play. These projects instead need a recog
 
 ## C4 · Teaching and explanation
 
-g05 asks for demonstrations. These questions target a specific mistaken prediction or a limit on what a demonstration establishes.
+These questions target a specific mistaken prediction or a limit on what a demonstration establishes.
 
 | ID | What the user needs | How to check usability |
 | --- | --- | --- |
@@ -216,7 +216,7 @@ g05 asks for demonstrations. These questions target a specific mistaken predicti
 
 ## C5 · Applied storytelling
 
-g09–12 build on invented premises. Here the storyteller must work with existing evidence, omissions, consent and audience expectations.
+Here the storyteller must work with existing evidence, omissions, consent and audience expectations.
 
 | ID | What the user needs | How to check usability |
 | --- | --- | --- |
