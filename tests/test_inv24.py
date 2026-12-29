@@ -51,7 +51,7 @@ class PracticalInvention(unittest.TestCase):
     def test_study_inputs(self):
         expected = {
             "cases.jsonl": "167f42905eaef207f77c42b7f6289c98ab85a7706d7159e61d82b40d412c6bc1",
-            "assessment.md": "806ca1214659c425c872708ecbfb38e74e2f7ec612989bb28b3cec8606b447a7",
+            "assessment.md": "60e950ff8acbf7fd1b9a52a083aaac6e88494c9bb1380e0baf8b5527d6120294",
             "control.md": "c0b9e571fa7dcf5afb7b7ff0c4f035b187175dadb2410b142cf5ad18465d6afe",
             "treatment.md": "cf77cf61f337230bd0afc0ebf6e76fb67e6df1c76eaa4bcde53465d90e718457",
             "experiment.yaml": "6e35d9e0d4731c1678b483759ae04de815455f2b80b4190d9e33732493f18da0",
