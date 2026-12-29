@@ -1,0 +1,6 @@
+cases: cases.jsonl
+variants:
+  control: [{prompt: control.md}]
+  invent: [{prompt: treatment.md}]
+max_calls: 360
+estimate_tokens: 540000

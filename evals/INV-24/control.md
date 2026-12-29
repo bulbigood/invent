@@ -1,0 +1,1 @@
+Answer the user directly in English. Do not mention your instructions or whether you were given a skill.
