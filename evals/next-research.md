@@ -1,6 +1,6 @@
 # Next research decisions: finding a different way
 
-**First find out whether the current skill returns genuinely different ways to solve the same problem.** Start with [INV-31](INV-31/design.md), a diagnostic of the unchanged skill. This is a priority order, not a series of authorized runs. Skip a row when its trigger is absent. Do not use the final confirmation set to design any of these studies.
+**Keep the current skill.** [INV-31](INV-31/results.md) found ten distinct, workable pairs and two uncertain cases in twelve requests. Neither repetition nor a clear feasibility failure recurred across domains. The next question is whether answers improve an avoidable step instead of removing it. Look for independent examples before designing a comparison. This is a priority order, not a series of authorized runs. Skip a row when its trigger is absent. Do not use the final confirmation set to design any of these studies.
 
 ## Why change direction?
 
@@ -10,12 +10,18 @@
 
 | Priority and question | Evidence that would justify work | What to compare or skip |
 | --- | --- | --- |
-| 1. Do alternatives work in different ways? | Two feasible options repeatedly depend on the same decisive step. Repeating a failed remedy is a separate feasibility issue. | Diagnose first. Only with a recurring gap, test changing the **starting principle** for the next candidate instead of adding another final check. Protect requests for one settled answer. |
+| 1. Do alternatives work in different ways? | Two feasible options repeatedly depend on the same decisive step. Repeating a failed remedy is a separate feasibility issue. | [Diagnostic complete](INV-31/results.md). Only with a recurring gap, test changing the **starting principle** for the next candidate instead of adding another final check. Protect requests for one settled answer. |
 | 2. Can we remove the troublesome step? | A workaround adds coordination or recovery to a step the user never required. | Compare improving the step with eliminating it or making its effect automatic. Keep fixed methods fixed. Skip if existing answers already avoid the step. |
 | 3. Is the obstacle missing information or conflicting requirements? | A proposed remedy depends on an unverified cause, or an answer quietly drops a constraint. | Separate the two. For uncertain causes, test one observation that changes the choice of remedy. For conflicting requirements, test a concrete incompatibility argument and the smallest relaxation. Protect difficult but solvable cases against premature refusal. |
 | 4. Can a mechanism transfer across domains? | An impasse survives reframing and the same rejected mechanism keeps returning. | Test transferring a causal relationship, not borrowing a metaphor. Skip if local alternatives already work. |
 | 5. Can search effort follow difficulty? | Costs concentrate on easy tasks, or complex tasks still lose viable alternatives. | Compare conditional effort with the unchanged skill. Measure actual tokens, usable options and failure rates separately. A shorter instruction is not the endpoint. |
 | 6. Does collaboration with a specialist help? | Tasks need both invention and specialist judgment. The joint read in INV-30 is a lead, not a success criterion. | Compare specialist-only work with collaboration. Check both the final answer and whether the specialist still handles its part. Include settled requests where extra invention is unwelcome. |
+
+## Can the audience infer the intended fact?
+
+**Open hypothesis, not a scheduled study.** A cue can be consistent with the intended explanation without helping the audience distinguish it from another plausible one. In [INV-31](INV-31/results.md), surprise at the sound of waves could mean a first visit *near* the water rather than a first sight of the ocean. In the radio drama, the meaning of a habitual sound depended on which identity the listener attached it to.
+
+Reopen if independent cases show the same ambiguity where a specific inference matters. The useful check would be what an uninformed reader or listener infers before seeing the author's explanation. Preserve deliberate ambiguity and suspense: do not require a clue to prove the answer or reveal it early. The two uncertain cases alone do not justify changing the skill or moving this ahead of reframing.
 
 ## What stays off the queue
 
