@@ -1,6 +1,14 @@
 # Research plan: when should invent run, and what should it change?
 
-**Quality → Generalization → Optimization → Activation → Final confirmation.** Improve what the skill does before deciding when to load it. Otherwise a broader body can make an early routing decision obsolete. The [INV-25–29 screens](screening-results.md) retained the current body. Keep it fixed for activation testing. The sections below preserve the original decision rules; untested hypotheses remain open only on the evidence specified below.
+**Quality → Generalization → Optimization → Activation → Final confirmation.** Improve what the skill does before deciding when to load it. Otherwise a broader body can make an early routing decision obsolete. The sections below the outcome preserve the original decision rules.
+
+## Program outcome: retain the current skill
+
+- **Does the skill help when supplied?** In [INV-24](INV-24/results.md), judges preferred answers with the skill more often in both display orders. Many pairs were Mixed. This comparison did not test automatic loading.
+- **Should the body change?** None of the [seven INV-25–29 edits](screening-results.md) advanced. Some gains depended on a single request. Moving a check improved preferences without repairing the targeted failures; shortening the body saved tokens but lost important comparisons.
+- **Should the description change?** [INV-30](INV-30/results.md) found no missed opportunities among 12 direct or implicit requests and no activations on six routine tasks. Skip broader wording. Specialist displacement remains untested.
+
+**Stop before final confirmation.** No candidate advanced, so there is no replacement to compare. The reserved confirmation set remains unused. This closes the current program, not the untested hypotheses below. Reopen a stage only when new evidence would change its decision.
 
 This is a roadmap, not a launch protocol or approval to run. The comparator is the [current skill at the planning baseline](https://github.com/bulbigood/invent/blob/346d88008f6197db9cf8946a047de94c6596aceb/skills/invent/SKILL.md), not an assistant without the skill. Reassess if that baseline changes.
 

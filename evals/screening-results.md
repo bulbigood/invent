@@ -1,6 +1,6 @@
 # INV-25–29: keep the current skill for activation testing
 
-None of the seven changes earned a larger confirmation run. Keep the [skill body tested here](https://github.com/bulbigood/invent/blob/9ef748c2ad2d9d4060b2478d6fde6c662d7fcc07/skills/invent/SKILL.md) fixed. The next question is whether the agent actually loads it when it would help. These studies supplied it directly; they cannot answer that question.
+None of the seven changes earned a larger confirmation run. Keep the [skill body tested here](https://github.com/bulbigood/invent/blob/9ef748c2ad2d9d4060b2478d6fde6c662d7fcc07/skills/invent/SKILL.md) fixed. These studies supplied the skill directly. [INV-30](INV-30/results.md) subsequently tested when the model actually loaded it.
 
 ## What changed for users?
 
