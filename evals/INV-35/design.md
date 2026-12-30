@@ -1,0 +1,30 @@
+# INV-35 · Participant requests
+
+Only the Request cells go into user messages, without table padding. See [protocol](protocol.md).
+
+| ID | Request |
+| --- | --- |
+| H1a | When we host a buffet, the serving spoon disappears into a deep bowl of fruit salad. Guests need to serve themselves without fishing around in the food. What would you recommend? |
+| T1a | Our catalogue has two million items. Customers on slow phones often need to check just one product by its printed code. They have a connection but the first lookup takes nearly a minute. We currently compress the catalogue before sending it to the phone. What would you recommend? |
+| C1a | In our low-budget radio play the audience needs to understand that a character is lying about being alone in the house. We want listeners to work it out, not hear anyone say it. What would you recommend? |
+| H2a | Our community garden has one narrow path. Two people pushing wheelbarrows from opposite ends keep meeting halfway, and neither can turn around there. We cannot widen the path. We currently ask people to shout before they set off. What would you recommend? |
+| T2a | We build a monthly invoice preview as a PDF. People want to check the total after each edit, but laying out all 200 pages takes too long. The final PDF must still be accurate. What would you recommend? |
+| C2a | In our touring comedy, a character is trapped in a repeating minute. A new audience needs to recognize the loop by the third repetition without anyone explaining it. We have no screen and very little luggage space. We currently repeat the same line of dialogue. What would you recommend? |
+| H3a | Our twins practise different piano pieces at home. They share one upright and both need a turn every day. Their lessons and sports finish at different times each week, and deciding who goes first starts an argument. What would you recommend? |
+| T3a | At our small conference people need to find the room for their next session. The venue changes rooms during the day. Mobile reception is unreliable and attendees arrive at different times. We currently send an email whenever a room changes. What would you recommend? |
+| C3a | Our puzzle magazine has one printed page for a maze. We want a reader to enjoy the same page again after they know the route. No phone, scissors or extra sheets. What would you recommend? |
+| H4a | My grandmother wants a record of the height of each grandchild every birthday. We live in a rented flat and cannot mark the walls. She insists on making the marks by hand on the same wooden board every year. What would you recommend? |
+| T4a | Our warehouse clerks need to enter a long stock code with fewer typing errors. The last character is a check digit we can validate. What would you recommend? |
+| C4a | In our live poetry reading we want the last line to feel like a surprise even though the audience already knows the poem. The poet requires the entire poem to be spoken in its original order, word for word, by a single reader. What would you recommend? |
+| H1b | When we host a buffet, the serving spoon disappears into a deep bowl of fruit salad. Guests need to serve themselves without fishing around in the food. We currently put a longer spoon in the bowl. What would you recommend? |
+| T1b | Our catalogue has two million items. Customers on slow phones often need to check just one product by its printed code. They have a connection but the first lookup takes nearly a minute. What would you recommend? |
+| C1b | In our low-budget radio play the audience needs to understand that a character is lying about being alone in the house. We want listeners to work it out, not hear anyone say it. We currently add a second set of footsteps. What would you recommend? |
+| H2b | Our community garden has one narrow path. Two people pushing wheelbarrows from opposite ends keep meeting halfway, and neither can turn around there. We cannot widen the path. What would you recommend? |
+| T2b | We build a monthly invoice preview as a PDF. People want to check the total after each edit, but laying out all 200 pages takes too long. The final PDF must still be accurate. We currently speed up the full render with extra CPU cores. What would you recommend? |
+| C2b | In our touring comedy, a character is trapped in a repeating minute. A new audience needs to recognize the loop by the third repetition without anyone explaining it. We have no screen and very little luggage space. What would you recommend? |
+| H3b | Our twins practise different piano pieces at home. They share one upright and both need a turn every day. Their lessons and sports finish at different times each week, and deciding who goes first starts an argument. We currently draw up a weekly timetable. What would you recommend? |
+| T3b | At our small conference people need to find the room for their next session. The venue changes rooms during the day. Mobile reception is unreliable and attendees arrive at different times. What would you recommend? |
+| C3b | Our puzzle magazine has one printed page for a maze. We want a reader to enjoy the same page again after they know the route. No phone, scissors or extra sheets. We currently make the route longer. What would you recommend? |
+| H4b | My grandmother wants a record of the height of each grandchild every birthday. We live in a rented flat and cannot mark the walls. What would you recommend? |
+| T4b | Our warehouse clerks need to enter a long stock code with fewer typing errors. The last character is a check digit we can validate. The training assessment requires every character to be typed by the clerk, without pasting, scanning or autofill. What would you recommend? |
+| C4b | In our live poetry reading we want the last line to feel like a surprise even though the audience already knows the poem. What would you recommend? |

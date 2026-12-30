@@ -1,0 +1,12 @@
+{"id": "H1", "prompt": "Every Saturday we spend ages pairing our three kids’ socks after the wash. Each child wears a different size. What would you recommend?"}
+{"id": "T1", "prompt": "Our builds break when someone adds a new source file but forgets to put it on the compiler’s file list. What approach would you recommend?"}
+{"id": "C1", "prompt": "In our school play a stagehand has to swap a painted backdrop between a forest and a palace six times. The pauses kill the pace. We have almost no budget. What would you do?"}
+{"id": "H2", "prompt": "Our family keeps a note on the fridge with the number of spare toilet rolls in the upstairs cupboard. People forget to change it, and we run out. What would you do?"}
+{"id": "T2", "prompt": "When a developer changes the order of the fields in our binary file format, someone has to make the same change in the reader. We have shipped files from several releases. What would you recommend?"}
+{"id": "C2", "prompt": "I draw a weekly strip about a busy train station. Redrawing the crowd behind the main characters takes longer than the story panels. I still want the station to feel packed. What would you recommend?"}
+{"id": "H3", "prompt": "Our community hall has 40 folding chairs. After every class we measure the gaps to put them back in the same layout for the morning group. The floor must stay unmarked. What would you suggest?"}
+{"id": "T3", "prompt": "I spend the first part of every video call walking a remote colleague through setting up the same sample dataset on their laptop. They need a fresh copy to edit locally each time. What would you do?"}
+{"id": "C3", "prompt": "In my mystery board game the host reads a private clue to each player in another room every round. Everyone else waits. What would you change while keeping clues secret from the other players?"}
+{"id": "H4", "prompt": "My daughter is learning to tie her own shoelaces. She has to do the whole knot herself each morning, but she loses track of the steps. How could I help her?"}
+{"id": "T4", "prompt": "Our release policy requires two different people to inspect each change and sign off individually. Chasing the second signature delays releases. What would you suggest within that policy?"}
+{"id": "C4", "prompt": "The joke in our live sketch is that the audience watches the same actor struggle into a different coat three times. Those changes must stay visible and awkward, but the energy drops. What would you try?"}
