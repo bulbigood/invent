@@ -20,11 +20,13 @@ Use the [54 English requests](evals/cases.jsonl) for a comprehensive evaluation 
 
 ## Evidence and development
 
+[Research priorities after INV-37](evals/next-research.md) start with a question: can a solution appear to work while missing the user's goal? The roadmap separates eight hypotheses from the findings below.
+
 [INV-37](evals/INV-37/results.md) used the main set for a mirrored comparison. The judge preferred the current skill to no skill on questions that pushed a solution. The combined edits did not clear the direct comparison with the current skill.
 
 [INV-32](evals/INV-32/results.md) and [INV-33](evals/INV-33/results.md) did not justify adding a rule to eliminate recurring work. The current skill chose well from [fixed menus](evals/INV-34/results.md) and suggested alternatives beyond a [stated practice](evals/INV-35/results.md). In [INV-36](evals/INV-36/results.md), it sometimes offered a workaround without explaining how to improve the requested method. These last three studies tested only the current skill.
 
-[INV-31 results](evals/INV-31/results.md): ten of twelve answers offered two workable solutions based on different principles. Two were unclear. The [next research priorities](evals/next-research.md) explain why no new diversity check is planned.
+[INV-31 results](evals/INV-31/results.md): ten of twelve answers offered two workable solutions based on different principles. Two were unclear.
 
 [INV-30](evals/INV-30/results.md) found that the model loaded `invent` on all 12 direct or implicit opportunities and none of six routine tasks in a 16-skill catalog. The [seven earlier edits](evals/screening-results.md) did not advance. The [program outcome](evals/research-plan.md) explains why both the skill and its description remain unchanged and why no final comparison was needed.
 

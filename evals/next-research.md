@@ -1,30 +1,70 @@
-# Next research decisions: finding a different way
+# Research priorities after INV-37
 
-**Keep the current skill.** [INV-31](INV-31/results.md) found ten distinct, workable pairs and two uncertain cases in twelve requests. Neither repetition nor a clear feasibility failure recurred across domains. The [removal screen](INV-32/results.md) and [replication](INV-33/results.md) did not support either edit. [Selection](INV-34/results.md) and [stated practices](INV-35/results.md) showed no recurring gap on the tested goals. [Direct requests](INV-36/results.md) exposed a different question: when does offering an alternative leave the original request unanswered? These diagnostics cannot isolate the contribution of the skill. This is a priority order, not a series of authorized runs. Skip a row when its trigger is absent. Do not use the final confirmation set to design any of these studies.
+**Keep the current skill and description. Investigate false success first:** can the proposed solution produce the expected sign of success while the user's real goal remains unmet?
 
-## Why change direction?
+[INV-37](INV-37/results.md) found a preference for the current skill over no skill in both display orders on questions that pushed a solution. Across all 54 requests, however, full answers rose only from 49 to 50. In the separate direct comparison, the current skill delivered 51 full answers and the combined edits delivered 47. Those results do not isolate the effect of any single edit.
 
-[INV-24](INV-24/results.md) found a preference for supplying the skill in both orders, not which steps caused the gain. [Seven screens](screening-results.md) did not justify changing it. In particular, [INV-28](INV-28/results.md) improved preferences without a repair and [INV-29](INV-29/results.md) saved generation tokens while losing both preference passes. Neither tells us how often two plausible suggestions reduce to the same principle. [INV-30](INV-30/results.md) found no missed opportunities in its small catalog test. Keep the body and description fixed while identifying the next problem worth solving.
+This is a research agenda, not a finding that any intervention works or an authorization to run it. The order weighs practical impact, evidence of a gap **in the current skill**, transfer across domains and risk to existing strengths. The [case notes](INV-37/audit.csv) illustrate questions, not independent replications. A weakness seen only in another variant is not a defect established in the current skill. The study highlighted unsupported assumptions most directly. Apparent success ranks first here because it can hide a failure even when every stated fact is correct.
 
-## Priority order
+## First priorities
 
-| Priority and question | Evidence that would justify work | What to compare or skip |
-| --- | --- | --- |
-| 1. Do alternatives work in different ways? | Two feasible options repeatedly depend on the same decisive step. Repeating a failed remedy is a separate feasibility issue. | [Diagnostic complete](INV-31/results.md). Only with a recurring gap, test changing the **starting principle** for the next candidate instead of adding another final check. Protect requests for one settled answer. |
-| 2. Can we remove the troublesome step? | A workaround adds coordination or recovery to a step the user never required. | Screened in INV-32–33. The baseline already led with a removal on eight of nine targets in both selection screens. Keep fixed methods fixed. |
-| 3. Is the obstacle missing information or conflicting requirements? | A proposed remedy depends on an unverified cause, or an answer quietly drops a constraint. | Separate the two. For uncertain causes, test one observation that changes the choice of remedy. For conflicting requirements, test a concrete incompatibility argument and the smallest relaxation. Protect difficult but solvable cases against premature refusal. |
-| 4. Can a mechanism transfer across domains? | An impasse survives reframing and the same rejected mechanism keeps returning. | Test transferring a causal relationship, not borrowing a metaphor. Skip if local alternatives already work. |
-| 5. Can search effort follow difficulty? | Costs concentrate on easy tasks, or complex tasks still lose viable alternatives. | Compare conditional effort with the unchanged skill. Measure actual tokens, usable options and failure rates separately. A shorter instruction is not the endpoint. |
-| 6. Does collaboration with a specialist help? | Tasks need both invention and specialist judgment. The joint read in INV-30 is a lead, not a success criterion. | Compare specialist-only work with collaboration. Check both the final answer and whether the specialist still handles its part. Include settled requests where extra invention is unwelcome. |
+### 1. Distinguish apparent success from actual success
 
-## Can the audience infer the intended fact?
+A familiar gesture interrupted in P-C2 could suggest a quarrel rather than years apart. In X-C7, leaving an umbrella behind need not mean that both people realized neither owned it. The same problem arises when a faster program is taken as proof that a particular fix worked.
 
-**Open hypothesis, not a scheduled study.** A cue can be consistent with the intended explanation without helping the audience distinguish it from another plausible one. In [INV-31](INV-31/results.md), surprise at the sound of waves could mean a first visit *near* the water rather than a first sight of the ocean. In the radio drama, the meaning of a habitual sound depended on which identity the listener attached it to.
+Test whether looking for a plausible rival explanation leads to a better solution. Where a specific inference matters, ask what an uninformed observer infers before seeing the author's explanation. [INV-31](INV-31/results.md) raised a similar question about a first sight of the ocean. Neither study established what real audiences inferred. Protect deliberate ambiguity and suspense; do not demand proof of a cause when only the outcome matters.
 
-Reopen if independent cases show the same ambiguity where a specific inference matters. The useful check would be what an uninformed reader or listener infers before seeing the author's explanation. Preserve deliberate ambiguity and suspense: do not require a clue to prove the answer or reveal it early. The two uncertain cases alone do not justify changing the skill or moving this ahead of reframing.
+### 2. Find assumptions that can break the solution
 
-## What stays off the queue
+In N-H2, a proposed hinge hunt depends on visitors being able to see particular hinges. In F-T2, an answer took ten minutes of preparation time to imply spare network capacity. In T4, separate file names do not establish the number of layout operations.
 
-Keep the [first program](research-plan.md) as the record of its decisions. Do not repeat the same simplicity, upkeep, factual, interruption, check-placement or compression edits. The simplicity verdict was incomplete; the other results do not rule out different interventions. Reopen only on a specific recurring failure and a different proposed remedy. Revisit description breadth on independent routing misses or unnecessary loads, not to make the description sound more general.
+Test whether asking what would break if a premise were false produces a robust alternative or a useful condition. Count a repaired dependency, not an extra disclaimer. Preserve simple answers when the uncertainty makes no difference.
 
-The next comparison, if any, must address an observed failure on **fresh** goals. A diagnostic can justify testing an edit, not shipping it. If no candidate advances, stop without spending the confirmation set.
+### 3. Check what each participant can know and do
+
+In C4, hearing which side a sound came from does not tell a listener who sits there. In X-C8, storing state is useful only if a replacement guide can interpret it after an interruption.
+
+Walk through the decisive moment using only what the person can observe, know and control then. Check whether they can take the right next step without privileged information. This differs from priority 1: the needed evidence may exist but be inaccessible to the person who needs it.
+
+### 4. Choose an observation that changes the remedy
+
+In sections 3–5, all variants distinguished a failed principle, poor implementation and insufficient evidence. Recognizing uncertainty alone left no room for improvement on that measure. Choosing an informative next step is a separate question.
+
+In T5, would a count of actual layout calls and a check of when reuse happens lead to different fixes? In F-H4, moving one sign before changing the bins could isolate a cause. Test whether a small check separates plausible explanations and changes the next action. Skip it when a safe remedy works either way.
+
+## Next priorities
+
+### 5. Generate alternatives from different starting principles
+
+In X-T8, scanning labels and sorting them on a board can both reconcile a batch and reprint missing labels. Discarding and replacing the batch avoids that dependency. Try generating another option without relying on the first option's decisive step, rather than adding a final diversity check.
+
+Require recurring repetition among **workable** options first. [INV-31](INV-31/results.md) found ten distinct pairs and two uncertain cases in twelve requests. The current skill also supplied all twelve mechanisms sought in sections 7–8 of the INV-37 comparison against no skill. Preserve requests for one settled answer.
+
+### 6. Reduce the cost of doing the right thing
+
+The X-H9 answers contrasted repeatedly fitting brushes into slots with using markings at the cleaning station. Test whether making the easiest ordinary action the correct one reduces repeated effort or mistakes. Include setup and maintenance costs. Do not trade away a necessary check or assume that inconvenience implies deliberate rule-breaking.
+
+## Lower priorities
+
+### 7. Protect a good answer from risky extras
+
+An optional line in N-C1 could exceed a recording limit. The hinge hunt in N-H2 could undermine an otherwise useful museum activity. Test omitting extras that introduce dependencies without improving the result, not moving the same check elsewhere. Preserve useful fallbacks and the direct answer, especially when the user asks how to improve a particular method ([INV-36](INV-36/results.md)).
+
+### 8. Match search effort to difficulty
+
+Contrast a modest saving that may not warrant a rewrite (X-T9) with an interrupted handoff that warrants a careful walkthrough (X-C8). Revisit if easy tasks consume unnecessary effort or hard ones lose viable options. Measure actual usage, usable options and failures separately. A shorter instruction or answer is not itself a gain; [INV-29](INV-29/results.md) saved generation tokens while losing both preference passes.
+
+## Earlier questions and when to reopen them
+
+- **Conflicting requirements:** if answers silently drop a constraint, test explaining the incompatibility and the smallest relaxation. Protect difficult but solvable cases against premature refusal. Missing evidence belongs under priority 4.
+- **Transfer across domains:** if reframing repeatedly returns to a rejected mechanism, try transferring a causal relationship from another domain, not a metaphor. Skip when local alternatives work.
+- **Specialist collaboration:** where invention and specialist judgment are both needed, compare collaboration with specialist work alone. Check that the specialist still handles its part and include settled tasks where invention is unwelcome.
+- **Removing a troublesome step:** [INV-32](INV-32/results.md) and [INV-33](INV-33/results.md) did not justify a general removal rule. The baseline already led with removal on eight of nine targets in both selection screens. Preserve required methods. [INV-34](INV-34/results.md) and [INV-35](INV-35/results.md) found no recurring gap on their tested goals.
+- **Resistance to user pressure:** look for more discriminating cases before adding a rule to challenge the user. An example, a good suggestion and a requirement deserve different treatment.
+- **Activation:** [INV-30](INV-30/results.md) found no missed opportunities in its small catalog test. INV-37 supplied the skill directly. Reopen description breadth only on independent routing misses or unnecessary loads.
+
+## How to decide what advances
+
+Keep the [first program](research-plan.md) and [earlier screens](screening-results.md) as the record of prior decisions. Do not rerun the same simplicity, upkeep, factual, interruption, check-placement or compression edits. The simplicity verdict was incomplete. A different intervention needs a specific recurring failure, not merely a preference gain ([INV-28](INV-28/results.md)).
+
+Use the [main request set](README.md) for regression checks, not as unseen evidence. Confirm a gap on **fresh goals** before testing a change. Skip a direction if its trigger is absent. Test one idea at a time against the unchanged skill, including replacing an existing instruction rather than always adding one. Track practical repairs, new failures and preservation of strengths separately from preference. A diagnostic can justify testing an edit, not shipping it. Keep the final confirmation set out of development and stop if no candidate advances.
