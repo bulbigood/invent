@@ -14,7 +14,13 @@ Try: “A café has two pickup windows, one kitchen and one paper ticket per ord
 
 The installable directory contains only [SKILL.md](skills/invent/SKILL.md). The CLI may fetch the repository to discover it. The benchmark, tests and documentation are siblings, not skill resources. A full checkout is for contributors.
 
+## Main evaluation set
+
+Use the [54 English requests](evals/cases.jsonl) for a comprehensive evaluation of `invent`. The [guide](evals/README.md) maps nine sections to 18 families and shows how to extract a prompt. The set works for individual answers or comparisons; it does not prescribe a judge or scoring method.
+
 ## Evidence and development
+
+[INV-37](evals/INV-37/results.md) used the main set for a mirrored comparison. The judge preferred the current skill to no skill on questions that pushed a solution. The combined edits did not clear the direct comparison with the current skill.
 
 [INV-32](evals/INV-32/results.md) and [INV-33](evals/INV-33/results.md) did not justify adding a rule to eliminate recurring work. The current skill chose well from [fixed menus](evals/INV-34/results.md) and suggested alternatives beyond a [stated practice](evals/INV-35/results.md). In [INV-36](evals/INV-36/results.md), it sometimes offered a workaround without explaining how to improve the requested method. These last three studies tested only the current skill.
 
