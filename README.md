@@ -20,6 +20,10 @@ Use the [54 English requests](evals/cases.jsonl) for a comprehensive evaluation 
 
 ## Evidence and development
 
+**INV-41 · Keep the current skill (V0).** We added one question to Replay in V2: could the same observable result occur without achieving the user’s goal? Across 13 runs of the [54 original requests](evals/cases.jsonl), a blind judge preferred V2 in both presentation orders for 140 of 702 pairs and V0 for 122. The other 440 had no consistent winner. V2 led in seven of 18 task families, V0 in eight, with three ties (two-sided exact sign test, p = 1.00). This does not establish an advantage or equivalence.
+
+The initial practical review used default ratings for 610 answers. A blind reassessment of all 636 answers in those batches changed 19 ratings before the variants were revealed. These ratings did not affect judging or sample selection. The audit found two false successes per version; this secondary result is exploratory.
+
 [Research priorities after INV-37](evals/next-research.md) start with a question: can a solution appear to work while missing the user's goal? The roadmap separates eight hypotheses from the findings below.
 
 [INV-37](evals/INV-37/results.md) used the main set for a mirrored comparison. The judge preferred the current skill to no skill on questions that pushed a solution. The combined edits did not clear the direct comparison with the current skill.
